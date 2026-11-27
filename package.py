@@ -1,6 +1,6 @@
 name = "maya_usd"
 
-version = "0.36.0.hh.1.3.1"
+version = "0.36.0.hh.1.3.2"
 
 authors = [
     "Autodesk",
